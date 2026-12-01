@@ -1,0 +1,581 @@
+---
+import '@fontsource-variable/geist';
+
+const title = 'Dasya Labs: custom software studio in Austin, Texas';
+const description =
+  'Dasya Labs is a software studio in Austin, Texas. We design, build and run custom web and mobile applications, offline-first software, and data and AI tooling.';
+const email = 'hello@dasyalabs.com';
+const mailto = `mailto:${email}?subject=${encodeURIComponent('Project enquiry')}`;
+const year = new Date().getFullYear();
+
+const services = [
+  {
+    name: 'Web applications',
+    body: 'Internal tools, customer portals and software products, built on proven foundations: TypeScript, React and PostgreSQL.',
+  },
+  {
+    name: 'Mobile apps',
+    body: 'iOS and Android from one codebase. We handle the store listings, the releases and the updates that follow.',
+  },
+  {
+    name: 'Offline-first software',
+    body: 'Apps that keep working when the connection does not: data on the device, dependable sync, and no lost entries.',
+  },
+  {
+    name: 'Data and AI tooling',
+    body: 'Pipelines, review tools and AI features that are measured against real data before anyone relies on them.',
+  },
+];
+
+const approach = [
+  {
+    name: 'Start with the work, not the spec',
+    body: 'We sit with the people who will use the software before we draw a single screen.',
+  },
+  {
+    name: 'Ship small and often',
+    body: 'You get working software in your hands every week or two. There is no big reveal at the end.',
+  },
+  {
+    name: 'Stay to run it',
+    body: 'Hosting, monitoring, backups and updates are part of the job, not a handover document.',
+  },
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href="https://dasyalabs.com/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#f4f4f1" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f0f0e" media="(prefers-color-scheme: dark)" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://dasyalabs.com/" />
+    <meta property="og:site_name" content="Dasya Labs" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta name="twitter:card" content="summary" />
+    <script
+      type="application/ld+json"
+      set:html={JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'Organization',
+        name: 'Dasya Labs',
+        legalName: 'Dasya Labs LLC',
+        url: 'https://dasyalabs.com/',
+        email,
+        address: {
+          '@type': 'PostalAddress',
+          addressLocality: 'Austin',
+          addressRegion: 'TX',
+          addressCountry: 'US',
+        },
+      })}
+    />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="wrap top">
+      <a class="brand" href="/" aria-label="Dasya Labs, home">
+        <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true">
+          <rect width="32" height="32" rx="7" class="mark-bg"></rect>
+          <path d="M10 7h6a9 9 0 0 1 0 18h-6z" class="mark-fg"></path>
+        </svg>
+        <span>Dasya Labs</span>
+      </a>
+      <nav aria-label="Sections">
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#approach">Approach</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="wrap hero">
+        <p class="place">
+          <span class="dot" aria-hidden="true"></span>
+          Austin, Texas
+          <span class="clock" hidden>
+            <span aria-hidden="true">·</span>
+            <time id="clock"></time> local time
+          </span>
+        </p>
+        <h1>Software built around how your business actually runs.</h1>
+        <p class="lede">
+          Dasya Labs is a small software studio. We design, build and run custom web and mobile
+          applications for companies that have outgrown off-the-shelf tools.
+        </p>
+        <p class="actions">
+          <a class="button" href={mailto}>Start a project</a>
+          <a class="quiet" href="#work">See our work</a>
+        </p>
+      </section>
+
+      <section class="wrap band" id="services" aria-labelledby="services-h">
+        <h2 class="label" id="services-h"><span>01</span> Services</h2>
+        <ul class="grid">
+          {
+            services.map((s) => (
+              <li>
+                <h3>{s.name}</h3>
+                <p>{s.body}</p>
+              </li>
+            ))
+          }
+        </ul>
+      </section>
+
+      <section class="wrap band" id="work" aria-labelledby="work-h">
+        <h2 class="label" id="work-h"><span>02</span> Work</h2>
+        <article class="case">
+          <p class="status">In pilot, 2026</p>
+          <h3>Sampurna Khata</h3>
+          <p>
+            Inventory, billing and credit ledgers for shops and traders in Nepal. It works offline
+            at the counter, in Nepali and English, on a phone or a PC, and keeps every device in
+            step once the connection returns.
+          </p>
+          <p class="by">Designed and built by Dasya Labs.</p>
+          <a class="quiet" href="https://sampurnakhata.com" rel="noopener">
+            sampurnakhata.com
+          </a>
+        </article>
+      </section>
+
+      <section class="wrap band" id="approach" aria-labelledby="approach-h">
+        <h2 class="label" id="approach-h"><span>03</span> Approach</h2>
+        <ol class="steps">
+          {
+            approach.map((a) => (
+              <li>
+                <h3>{a.name}</h3>
+                <p>{a.body}</p>
+              </li>
+            ))
+          }
+        </ol>
+      </section>
+
+      <section class="wrap band contact" id="contact" aria-labelledby="contact-h">
+        <h2 class="label" id="contact-h"><span>04</span> Contact</h2>
+        <div>
+          <p class="ask">Tell us what you are trying to build.</p>
+          <a class="mail" href={mailto}>{email}</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="wrap foot">
+      <p>© {year} Dasya Labs LLC</p>
+      <p>Austin, Texas, USA</p>
+    </footer>
+
+    <script is:inline>
+      (function () {
+        var el = document.getElementById('clock');
+        if (!el) return;
+        var format = new Intl.DateTimeFormat('en-US', {
+          timeZone: 'America/Chicago',
+          hour: 'numeric',
+          minute: '2-digit',
+        });
+        function tick() {
+          el.textContent = format.format(new Date());
+        }
+        tick();
+        el.parentElement.hidden = false;
+        setInterval(tick, 30000);
+      })();
+    </script>
+  </body>
+</html>
+
+<style is:global>
+  :root {
+    --paper: #f4f4f1;
+    --ink: #141413;
+    --muted: #63635e;
+    --line: #d9d9d3;
+    --accent: #b8430a;
+    --on-accent: #ffffff;
+    color-scheme: light dark;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #0f0f0e;
+      --ink: #ededea;
+      --muted: #a1a19b;
+      --line: #2b2b28;
+      --accent: #ff8a4c;
+      --on-accent: #0f0f0e;
+    }
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Geist Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  p,
+  ul,
+  ol {
+    margin: 0;
+    padding: 0;
+  }
+
+  ul,
+  ol {
+    list-style: none;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  [id] {
+    scroll-margin-top: 1.5rem;
+  }
+
+  .wrap {
+    width: 100%;
+    max-width: 72rem;
+    margin-inline: auto;
+    padding-inline: clamp(1.25rem, 5vw, 3rem);
+  }
+
+  .skip {
+    position: absolute;
+    left: 1rem;
+    top: -4rem;
+    background: var(--ink);
+    color: var(--paper);
+    padding: 0.5rem 0.875rem;
+    border-radius: 0.375rem;
+  }
+
+  .skip:focus {
+    top: 1rem;
+  }
+
+  /* Header */
+
+  .top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem 2rem;
+    padding-block: 1.5rem;
+  }
+
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.625rem;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+  }
+
+  .mark-bg {
+    fill: var(--ink);
+  }
+
+  .mark-fg {
+    fill: var(--paper);
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.5rem;
+    font-size: 0.9375rem;
+    color: var(--muted);
+  }
+
+  nav a {
+    padding-block: 0.375rem;
+  }
+
+  nav a:hover {
+    color: var(--ink);
+  }
+
+  /* Hero */
+
+  .hero {
+    padding-block: clamp(3.5rem, 11vw, 9rem) clamp(4rem, 10vw, 8rem);
+  }
+
+  .place {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.9375rem;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .clock {
+    display: inline-flex;
+    gap: 0.5rem;
+  }
+
+  .clock[hidden] {
+    display: none;
+  }
+
+  .dot {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+
+  h1 {
+    margin-top: 1.5rem;
+    max-width: 17ch;
+    font-size: clamp(2.5rem, 7.4vw, 5.75rem);
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: -0.04em;
+    text-wrap: balance;
+  }
+
+  .lede {
+    margin-top: clamp(1.5rem, 3vw, 2.25rem);
+    max-width: 38rem;
+    font-size: clamp(1.125rem, 1.6vw, 1.3125rem);
+    line-height: 1.5;
+    color: var(--muted);
+    text-wrap: pretty;
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem 1.75rem;
+    margin-top: 2.25rem;
+  }
+
+  .button {
+    display: inline-flex;
+    align-items: center;
+    min-height: 3rem;
+    padding: 0 1.375rem;
+    border-radius: 999px;
+    background: var(--accent);
+    color: var(--on-accent);
+    font-weight: 500;
+    transition: opacity 0.15s ease;
+  }
+
+  .button:hover {
+    opacity: 0.88;
+  }
+
+  .quiet {
+    display: inline-block;
+    padding-block: 0.375rem;
+    border-bottom: 1px solid var(--line);
+    transition: border-color 0.15s ease;
+  }
+
+  .quiet:hover {
+    border-color: var(--ink);
+  }
+
+  /* Sections */
+
+  .band {
+    display: grid;
+    gap: 1.75rem;
+    padding-block: clamp(2.5rem, 6vw, 4.5rem);
+    border-top: 1px solid var(--line);
+  }
+
+  @media (min-width: 52rem) {
+    .band {
+      grid-template-columns: 14rem 1fr;
+      gap: 3rem;
+    }
+  }
+
+  .label {
+    font-size: 0.9375rem;
+    font-weight: 500;
+    letter-spacing: 0;
+  }
+
+  .label span {
+    margin-right: 0.625rem;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
+
+  h3 {
+    font-size: 1.25rem;
+    font-weight: 500;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+  }
+
+  .grid {
+    display: grid;
+    gap: 2.25rem 3rem;
+  }
+
+  @media (min-width: 38rem) {
+    .grid {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  .grid p,
+  .steps p {
+    margin-top: 0.5rem;
+    color: var(--muted);
+    text-wrap: pretty;
+  }
+
+  .case {
+    max-width: 40rem;
+  }
+
+  .case h3 {
+    margin-top: 0.5rem;
+    font-size: clamp(1.75rem, 3.6vw, 2.5rem);
+    letter-spacing: -0.035em;
+    line-height: 1.1;
+  }
+
+  .case p {
+    margin-top: 1rem;
+    color: var(--muted);
+    text-wrap: pretty;
+  }
+
+  .case .status {
+    margin-top: 0;
+    font-size: 0.9375rem;
+    color: var(--accent);
+  }
+
+  .case .by {
+    color: var(--ink);
+  }
+
+  .case .quiet {
+    margin-top: 1.25rem;
+  }
+
+  .steps {
+    display: grid;
+    gap: 2rem;
+    counter-reset: step;
+  }
+
+  @media (min-width: 60rem) {
+    .steps {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2.5rem;
+    }
+  }
+
+  .steps li {
+    counter-increment: step;
+  }
+
+  .steps li::before {
+    content: counter(step);
+    display: grid;
+    place-items: center;
+    width: 2rem;
+    height: 2rem;
+    margin-bottom: 1rem;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    font-size: 0.875rem;
+    font-variant-numeric: tabular-nums;
+    color: var(--muted);
+  }
+
+  .contact {
+    padding-bottom: clamp(4rem, 9vw, 7rem);
+  }
+
+  .ask {
+    color: var(--muted);
+    font-size: clamp(1.125rem, 1.6vw, 1.3125rem);
+  }
+
+  .mail {
+    display: inline-block;
+    margin-top: 0.75rem;
+    font-size: clamp(1.625rem, 5.4vw, 3.75rem);
+    font-weight: 500;
+    line-height: 1.1;
+    letter-spacing: -0.04em;
+    overflow-wrap: anywhere;
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 0.125rem;
+    transition: color 0.15s ease;
+  }
+
+  .mail:hover {
+    color: var(--accent);
+  }
+
+  .foot {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.5rem 2rem;
+    padding-block: 1.75rem 2.5rem;
+    border-top: 1px solid var(--line);
+    font-size: 0.9375rem;
+    color: var(--muted);
+  }
+</style>
